@@ -1,0 +1,10 @@
+{
+  "id": 192393739,
+  "created_at": "2026-12-13T12:57:42.000Z",
+  "repository_selection": "selected",
+  "permissions": {
+    "metadata": "read",
+    "statuses": "write"
+  },
+  "repositories": ["mallomics", "mall-lab.r-universe.dev"]
+}
